@@ -1,0 +1,8 @@
+section#facts .number-counters .counters-item i{
+    display: block;
+    margin: auto;
+}
+
+footer .footer_logo img{
+    width: 150px;
+}
